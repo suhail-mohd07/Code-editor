@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Code-Editor/static/css/main.91ec73a9.css",
+    "main.js": "/Code-Editor/static/js/main.6d3a6d70.js",
+    "index.html": "/Code-Editor/index.html",
+    "main.91ec73a9.css.map": "/Code-Editor/static/css/main.91ec73a9.css.map",
+    "main.6d3a6d70.js.map": "/Code-Editor/static/js/main.6d3a6d70.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.91ec73a9.css",
+    "static/js/main.6d3a6d70.js"
+  ]
+}
